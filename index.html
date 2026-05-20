@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+      <!--Header section-->
+    <header>
+        <div class="header-container">
+          
+            <img src="images\logo.png" alt="Logo" height="70" width="150">
+
+            <!--Toggle button for mobile-->
+            <button class="nav-toggle" onclick="togggleNav()">☰</button>
+
+        <nav class="main-nav">
+            <a href="#About">About Us</a> 
+            <a href="#Training">Training</a> 
+            <a href="#Testimonials">Testimonials</a> 
+            
+            <a href="#Partners">Our Partners</a>
+            <a href="#Contact">Contact Us</a> 
+           
+
+        </nav>
+        </div>
+    </header>
+
+   <section class="banner">
+    <!-- Background Video -->
+    <video id="bannerVideo" autoplay muted playsinline>
+      <source src="ban.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+
+    <!-- Photo Slideshow (hidden until video ends) -->
+    <div class="slides" id="slideshow">
+      <img src="ban.jpg" alt="Slide 1">
+      <img src="code.jpg" alt="Slide 2">
+      
+    </div>
+
+    <div class="overlay"></div>
+    <div class="content">
+      <h1>Upgrade Your Skills Today</h1>
+      <p>Join our learners in mastering tech, business, and creative skills from industry experts.</p>
+      <a href="#courses" class="btn">Join Now</a>
+    </div>
+  </section>
+  <section id="About">
+    <div class="about-container">
+    <div class="laptop-container">
+      
+    <!-- Laptop image -->
+    <img src="images\laptop.png" alt="Laptop">
+    
+    <!-- About Us content inside screen -->
+    <div class="screen-content">
+      <h2>About Us</h2>
+      <p> 
+        Welcome to <strong>ROBOLOX</strong> – your online platform to master coding, 
+        build real projects, and grow your career in tech .  
+        We combine interactive courses, mentorship, and community learning to make coding easy and fun!
+      </p>
+
+      <!-- Features section -->
+      <div class="features">
+        <div class="feature-card">
+          <h3> Learn Coding</h3>
+          <p>Step-by-step tutorials in Python, Java, C++, Web Development, and more.</p>
+        </div>
+        <div class="feature-card">
+          <h3> Real Projects</h3>
+          <p>Hands-on projects to apply your skills and build a solid portfolio.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Mentorship</h3>
+          <p>Get guided by industry experts and solve your coding doubts instantly.</p>
+        </div>
+        <div class="feature-card">
+          <h3> Community</h3>
+          <p>Join thousands of learners, share knowledge, and grow together.</p>
+        </div>
+        <div class="feature-card">
+  <h3> AI Study Tools</h3>
+  <p>Generate notes, quizzes, flashcards, and summaries instantly using smart AI-powered tools.</p>
+</div>
+
+<div class="feature-card">
+  <h3>Career & Resume Builder</h3>
+  <p>Create professional resumes, track your progress, and prepare for interviews with guided support.</p>
+</div>
+      </div>
+
+      <!-- Call to action -->
+      <div class="cta">
+        <button>Start Learning Today</button>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!--Courses section-->
+<section id="Training" class="training-section">
+    <div class="training-header">
+        <h2> Explore Our Training Programs</h2>
+        <p>Learn from industry experts with hands-on projects, real-world skills, and guided mentorship!</p>
+    </div>
+
+    <div class="training-cards">
+        <div class="training-card">
+            <img src="images/Web dev.jpg" alt="Web Development">
+            <h3> Web Development</h3>
+            <p>Build modern websites & progressive web apps using HTML, CSS, JavaScript, React & more.</p>
+            <a href="#Enroll" class="btn-secondary">Enroll Now</a> <br><br>
+        </div>
+
+        <div class="training-card">
+            <img src="images/python.jpg" alt="Python Programming">
+            <h3> Python Programming</h3>
+            <p>Master Python from basics to advanced topics like Data Science, Machine Learning, and Automation.</p>
+            <a href="#Enroll" class="btn-secondary">Enroll Now</a><br><br>
+        </div>
+
+        <div class="training-card">
+            <img src="images/cloud.jpg" alt="Cloud Computing">
+            <h3> Cloud Computing</h3>
+            <p>Learn AWS, Azure & Google Cloud to build scalable cloud applications and solutions like a pro.</p>
+            <a href="#Enroll" class="btn-secondary">Enroll Now</a><br><br>
+        </div>
+
+        <div class="training-card">
+            <img src="images/ADS.webp" alt="AI & Data Science">
+            <h3> AI & Data Science</h3>
+            <p>Understand AI fundamentals, data analytics, machine learning models, and advanced data visualization.</p>
+            <a href="#Enroll" class="btn-secondary">Enroll Now</a><br><br>
+        </div>
+        <div class="training-card">
+            <img src="images/python and ai.png" alt="Python and ai">
+            <h3>  Python & AI</h3>
+            <p>Deep dive into OOP, APIs, automation scripting, web scraping, and real-world backend development.</p>
+            <a href="#Enroll" class="btn-secondary">Enroll Now</a><br><br>
+        </div>
+        <div class="training-card">
+            <img src="images/uiux.png" alt="ui/ux">
+            <h3> UI / UX Design</h3>
+            <p>Learn wireframing, prototyping, user research, and modern design tools like Figma to create user experiences.</p>
+            <a href="#Enroll" class="btn-secondary">Enroll Now</a><br><br>
+        </div>
+        <div class="training-card">
+            <img src="images/digital-marketing.jpg" alt="digital marketting">
+            <h3> Digital Marketing</h3>
+            <p>Master SEO, social media marketing, Google Ads, branding strategies, and analytics to grow businesses.</p>
+            <a href="#Enroll" class="btn-secondary">Enroll Now</a><br><br>
+        </div>
+        <div class="training-card">
+            <img src="images/inernship program.jpg" alt="AI & Data Science">
+            <h3> Internship Programs</h3>
+            <p>Gain real industry experience through guided internships, live projects, mentorship, and certification support.</p>
+            <a href="#Enroll" class="btn-secondary">Enroll Now</a><br><br>
+        </div>
+    </div>
+</section>
+  
+<!-- Testimonials Section -->
+<section id="Testimonials" class="testimonials-section">
+  <div class="testimonials-header">
+    <h2> What Our Students Say</h2>
+    <p>Real success stories from our learners </p>
+  </div>
+
+  <div class="testimonial-slider">
+    <div class="testimonial-track">
+
+      <!-- Testimonial 1 -->
+      <div class="testimonial-card">
+        <img src="images/user1.jpg" alt="Student">
+        <h3>Arun </h3>
+        <p class="role">Full Stack Developer</p>
+        <div class="stars">★★★★★</div>
+        <p class="review">
+          Robolox helped me master Web Development from scratch.
+          The projects and mentorship boosted my confidence!
+        </p>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="testimonial-card">
+        <img src="images/user2.avif" alt="Student">
+        <h3>Priya </h3>
+        <p class="role">Cloud Engineer</p>
+        <div class="stars">★★★★★</div>
+        <p class="review">
+          The Cloud Computing course was practical and industry-focused.
+          I landed my internship within 3 months!
+        </p>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="testimonial-card">
+        <img src="images/user3.jpg" alt="Student">
+        <h3>Rahul </h3>
+        <p class="role">Data Analyst</p>
+        <div class="stars">★★★★★</div>
+        <p class="review">
+          AI & Data Science training was amazing.
+          Real-time datasets and guidance made learning easy.
+        </p>
+      </div>
+
+      <!-- Testimonial 4 -->
+      <div class="testimonial-card">
+        <img src="images/user4.jpg" alt="Student">
+        <h3>Amal </h3>
+        <p class="role">Data Analyst</p>
+        <div class="stars">★★★★★</div>
+        <p class="review">
+          AI & Data Science training was amazing.
+          Real-time datasets and guidance made learning easy.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Partners Section -->
+<section id="Partners" class="partners-section">
+  <div class="partners-header">
+    <h2> Our Trusted Partners</h2>
+      </div>
+
+  <div class="partners-logos">
+    <div class="partner"><img src="images/google.png" alt="Google"></div>
+    <div class="partner"><img src="images/microsoft.png" alt="Microsoft"></div>
+    <div class="partner"><img src="images/logo-ibm-png-ibm-logo-png-4464.png" alt="IBM"></div>
+    <div class="partner"><img src="images/tata-consultancy-services-logo-tcs.png" alt="Udemy"></div>
+    <div class="partner"><img src="images/Zoho_Corporation-Logo.wine.png" alt="MIT"></div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="Contact" class="contact-section">
+  <div class="contact-header">
+    <h2> Get in Touch</h2>
+    <p>We’d love to hear from you! Reach out with any questions, feedback, or collaboration ideas.</p>
+  </div>
+
+  <div class="contact-container">
+    <!-- Contact Form -->
+    <form class="contact-form" id="contact-form">
+  <input type="text" name="from_name" placeholder="Your Name" required>
+  <input type="email" name="from_email" placeholder="Your Email" required>
+  <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+  <button type="submit">Submit</button>
+</form>
+
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h3>📍 Our Office</h3>
+      <p>123 Tech Street, Innovation City</p>
+      <h3>📞 Call Us</h3>
+      <p>+91 98765 43210</p>
+      <h3>📧 Email</h3>
+      <p>support@robolox.com</p>
+      
+      <!-- Social Icons -->
+      <div class="social-icons">
+        <a href="#"><img src="images\discord-logo-discord-icon-transparent-free-png.webp" alt="Discord"></a>
+        <a href="#"><img src="images/lin.jpg" alt="LinkedIn"></a>
+        <a href="#"><img src="images/insta.jpg" alt="Instagram"></a>
+      </div>
+    </div>
+  </div>
+
+  
+</section>
+
+  <script>
+    
+     function togggleNav() {
+    document.querySelector(".main-nav").classList.toggle("show");
+  }
+    const video = document.getElementById('bannerVideo');
+    const slideshow = document.getElementById('slideshow');
+
+    video.addEventListener('ended', () => {
+      video.style.display = "none";       // Hide video
+      slideshow.classList.add("active");  // Show slideshow
+    });
+  </script>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+  (function() {
+    emailjs.init("lNE4FNzYQoZ9lKptx"); // Replace with your Public Key
+  })();
+
+  document.getElementById("contact-form").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    emailjs.sendForm("service_fclihrm", "template_co1rvzn", this)
+      .then(function() {
+        alert("Message sent successfully!");
+      }, function(error) {
+        alert("Failed to send message. Try again.");
+        console.log(error);
+      });
+  });
+</script>
+<script>
+window.addEventListener("DOMContentLoaded", () => {
+  const backToTopBtn = document.getElementById("backToTopBtn");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 300) {
+      backToTopBtn.style.display = "block";
+    } else {
+      backToTopBtn.style.display = "none";
+    }
+  });
+});
+</script>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- About Company -->
+    <div class="footer-col">
+      <h3>Robolox</h3>
+      <p>
+        Robolox is a modern learning platform where students master coding,
+        build real-world projects, and grow their careers with expert mentorship.
+      </p>
+    </div>
+
+   
+
+    <!-- Training Programs -->
+    <div class="footer-col">
+      <h3>Programs</h3>
+      <ul>
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">Python Programming</a></li>
+        <li><a href="#">Cloud Computing</a></li>
+        <li><a href="#">AI & Data Science</a></li>
+        <li><a href="#">Internship Programs</a></li>
+      </ul>
+    </div>
+
+    <!-- Student Resources -->
+    <div class="footer-col">
+      <h3>Student Resources</h3>
+      <ul>
+        <li><a href="#">Hands on learning</a></li>
+        <li><a href="#">Coding Practice</a></li>
+        <li><a href="#">Interview Preparation</a></li>
+        <li><a href="#">Career Guidance</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 Robolox. All Rights Reserved.</p>
+  </div>
+
+</footer>
+
+  ⬆
+</a>
+
+<a href="#" id="backToTopBtn">
+  <img src="images/banner.jpeg" alt="Back to Top">
+</a>
+</body>
+</html>
